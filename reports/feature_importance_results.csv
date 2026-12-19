@@ -1,0 +1,16 @@
+Feature,Importance
+num__sender_balance_error,0.24973224331385244
+num__sender_balance_change,0.14312456358877834
+num__newbalanceOrig,0.1171477382101032
+num__step,0.10236228562527604
+cat__type_PAYMENT,0.08368758270079603
+cat__type_TRANSFER,0.0685322136304971
+num__oldbalanceDest,0.04671087148142148
+num__amount,0.04486273290292272
+num__oldbalanceOrg,0.033769179671105334
+num__newbalanceDest,0.02812423838634489
+num__receiver_balance_change,0.02538255739423076
+num__receiver_balance_error,0.023967368775536825
+cat__type_CASH_OUT,0.02041320371016876
+cat__type_CASH_IN,0.011415911008936488
+cat__type_DEBIT,0.0007673096000296022
